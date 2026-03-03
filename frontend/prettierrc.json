@@ -1,0 +1,8 @@
+{
+    "sem": true,
+    "singleQuate": true,
+    "jsxSingleQuote": false,
+    "trailingComma": "es5",
+    "tabWidth": 2,
+    "endOfLine": "auto"
+}
